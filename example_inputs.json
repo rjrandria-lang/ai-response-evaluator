@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "What is the capital of France?",
+    "response": "The capital of France is Paris. It has been the country's political and cultural center for centuries and is home to landmarks such as the Eiffel Tower and the Louvre."
+  },
+  {
+    "prompt": "Explain how photosynthesis works.",
+    "response": "Photosynthesis is the process by which plants convert light energy into chemical energy. First, chlorophyll in the leaves absorbs sunlight. Then, the plant uses that energy to convert carbon dioxide (CO₂) from the air and water (H₂O) from the soil into glucose (C₆H₁₂O₆) and oxygen (O₂). The overall equation is: 6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂. The glucose is used as food for the plant, and the oxygen is released as a byproduct."
+  },
+  {
+    "prompt": "What are the main causes of climate change?",
+    "response": "Climate change is primarily driven by the increase of greenhouse gases in the atmosphere. The main causes include: (1) Burning of fossil fuels such as coal, oil, and natural gas, which releases large amounts of CO₂. (2) Deforestation, which reduces the number of trees that absorb CO₂. (3) Industrial processes and agriculture, which produce methane and nitrous oxide. These gases trap heat in the atmosphere, leading to a rise in global temperatures. Human activity has accelerated these processes significantly since the Industrial Revolution."
+  },
+  {
+    "prompt": "Write a Python function that reverses a string.",
+    "response": "def reverse_string(s):\n    return s[::-1]\n\n# Example usage\nprint(reverse_string('hello'))  # Output: 'olleh'"
+  },
+  {
+    "prompt": "What is machine learning?",
+    "response": "Machine learning is a branch of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. Instead of following hard-coded rules, a machine learning model identifies patterns in data and uses those patterns to make predictions or decisions. For example, a spam filter learns to distinguish spam from legitimate email by analysing thousands of examples of each. Common types include supervised learning, unsupervised learning, and reinforcement learning."
+  },
+  {
+    "prompt": "How does the internet work?",
+    "response": "The internet is a global network of interconnected computers that communicate using a standardised set of protocols, primarily TCP/IP. When you request a webpage, your device sends a packet of data to a DNS server, which translates the domain name (e.g., example.com) into an IP address. The packet travels through routers across the network until it reaches the destination server, which sends the requested data back in small packets. Your browser reassembles these packets and displays the page. The process typically takes milliseconds."
+  },
+  {
+    "prompt": "What is the Pythagorean theorem?",
+    "response": "The Pythagorean theorem states that in a right-angled triangle, the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the other two sides. It is expressed as a² + b² = c², where c is the hypotenuse. For example, if a = 3 and b = 4, then c = √(9 + 16) = √25 = 5."
+  },
+  {
+    "prompt": "What is the difference between a list and a tuple in Python?",
+    "response": "Both lists and tuples are ordered collections in Python, but they differ in mutability. A list is mutable, meaning you can add, remove, or change its elements after creation (e.g., my_list.append(4)). A tuple is immutable; once created, its contents cannot be changed (e.g., my_tuple = (1, 2, 3)). Because tuples are immutable, they are generally faster and can be used as dictionary keys, while lists cannot."
+  },
+  {
+    "prompt": "What causes rainbows?",
+    "response": "Rainbows are caused by the refraction, dispersion, and reflection of sunlight inside water droplets in the atmosphere. When sunlight enters a droplet, it slows down and bends (refracts). Because different wavelengths of light bend by slightly different amounts, the white light splits into its component colours (dispersion). The light then reflects off the inside back of the droplet and exits, creating the arc of colours we see ranging from red on the outside to violet on the inside."
+  },
+  {
+    "prompt": "Describe the water cycle.",
+    "response": "The water cycle describes the continuous movement of water through Earth's systems. It has four main stages: (1) Evaporation – the sun heats water in oceans, lakes, and rivers, turning it into water vapour that rises into the atmosphere. (2) Condensation – as the vapour cools at higher altitudes, it forms clouds. (3) Precipitation – water falls back to the surface as rain, snow, or hail. (4) Collection – water gathers in oceans, rivers, and groundwater, and the cycle begins again."
+  }
+]
