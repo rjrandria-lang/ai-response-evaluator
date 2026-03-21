@@ -1,0 +1,4 @@
+# No external dependencies are required.
+# The evaluator relies solely on the Python standard library.
+# If you wish to run the optional JSON output feature, no additional packages
+# are needed beyond Python 3.8+.
